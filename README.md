@@ -1,4 +1,5 @@
 <h1 align="center">Hi, I'm Abdulkadir</h1>
+<h2 align="center"> Portfolio: https://abdulkadir-abdo.pages.dev/</h2>
 
 <h3 align="center">Computer Science & Engineering Student at ASTU · AI/ML Enthusiast · Competitive Programmer</h3>
 
